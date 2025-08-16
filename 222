@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist & Planilha de Despesas - CM Consultor Senior</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            text-align: center;
+        }
+        .section {
+            background: #fff;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #2c3e50;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .product {
+            margin: 1.5rem 0;
+        }
+        .product h3 {
+            color: #27ae60;
+            font-size: 1.5rem;
+        }
+        .price {
+            font-size: 1.2rem;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .cta {
+            display: inline-block;
+            background: #27ae60;
+            color: #fff;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        .cta:hover {
+            background: #219653;
+        }
+        .bundle {
+            background: #f1c40f;
+            color: #fff;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+        }
+        .bundle .cta {
+            background: #e67e22;
+        }
+        .bundle .cta:hover {
+            background: #d35400;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #2c3e50;
+            color: #fff;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            .section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Checklist & Planilha de Despesas - CM Consultor Senior</h1>
+        <p>Domine as Suas Finanças com Ferramentas Práticas!</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>Bem-vindo ao Próximo Passo!</h2>
+            <p>Se leu o nosso e-book gratuito "<em>As Suas Contas Fecham no Fim do Mês?</em>", já sabe como identificar excessos como subscrições e jantares fora. Agora, transforme esse conhecimento em ação com as nossas ferramentas pagas, criadas para a classe média europeia. Disponíveis para compra exclusiva via Instagram!</p>
+        </div>
+
+        <div class="section">
+            <h2>Os Nossos Produtos</h2>
+            <div class="product">
+                <h3>Checklist de Entradas e Saídas de Dinheiro (Excel)</h3>
+                <p>Registe rendimentos (salário, extras, aluguéis) vs. despesas (fixas, variáveis, impulsivas). Calcula o balanço automaticamente e ajuda a poupar desde o primeiro mês!</p>
+                <p class="price">Apenas €9,99</p>
+                <a href="https://www.instagram.com/youraccount/dm" class="cta" target="_blank">Comprar Agora</a>
+            </div>
+            <div class="product">
+                <h3>Planilha Inteligente de Despesas (Excel com Dashboard)</h3>
+                <p>Registe gastos por categoria (alimentação, transporte, etc.) com gráficos para visualizar e cortar excessos. Inclui exemplos reais para começar já!</p>
+                <p class="price">Apenas €14,99</p>
+                <a href="https://www.instagram.com/youraccount/dm" class="cta" target="_blank">Comprar Agora</a>
+            </div>
+            <div class="bundle">
+                <h3>Oferta Especial: Pacote Completo</h3>
+                <p>Compre os dois juntos e poupe 33%! Ideal para gerir tudo de uma vez.</p>
+                <p class="price">Apenas €19,99</p>
+                <a href="https://www.instagram.com/youraccount/dm" class="cta" target="_blank">Aproveitar Oferta</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Porquê Comprar?</h2>
+            <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+                <li>Complementa o e-book gratuito com ferramentas práticas.</li>
+                <li>Fácil de usar no Excel ou Google Sheets.</li>
+                <li>Poupanças reais: até €200-€500/mês relatadas por usuários.</li>
+                <li>Entrega imediata por e-mail após pagamento (Pix, MB Way ou link seguro).</li>
+            </ul>
+            <p><strong>Nota:</strong> Atualizações gratuitas e suporte básico incluídos!</p>
+        </div>
+
+        <div class="section">
+            <h2>Comece Hoje!</h2>
+            <p>Envie-nos uma mensagem no Instagram para comprar ou esclarecer dúvidas. As suas finanças vão agradecer esta decisão! 💰</p>
+            <a href="https://www.instagram.com/youraccount/dm" class="cta" target="_blank">Enviar Mensagem</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 CM Consultor Senior. Todos os direitos reservados. | Grok não é consultor financeiro; consulte um profissional.</p>
+    </footer>
+</body>
+</html>
